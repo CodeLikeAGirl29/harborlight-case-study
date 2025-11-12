@@ -1,0 +1,17 @@
+{
+  "period": "2025-04-01 to 2025-04-28",
+  "traffic": {
+    "organic_clicks_before": 642,
+    "organic_clicks_after": 841,
+    "avg_time_on_home_before_sec": 42,
+    "avg_time_on_home_after_sec": 83
+  },
+  "conversions": {
+    "form_submissions_before": 83,
+    "form_submissions_after": 118
+  },
+  "notes": [
+    "Red snapper season teaser page indexed within 10 days.",
+    "Sticky CTA improved mobile tap-through on iOS."
+  ]
+}
